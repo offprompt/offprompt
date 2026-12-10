@@ -24,7 +24,7 @@
     "@types/cross-spawn": "^6.0.6",
     "@types/node": "catalog:",
     "add-mcp": "^2.4.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "esbuild": "catalog:",
     "eslint": "catalog:",
     "typescript": "catalog:",
